@@ -48,10 +48,6 @@
   },
   "history": [
     {
-      "t": 1789512977361,
-      "v": 199.22491014000002
-    },
-    {
       "t": 1789513738954,
       "v": 199.22491014000002
     },
@@ -4046,6 +4042,10 @@
     {
       "t": 1798559932050,
       "v": 190.03798494000003
+    },
+    {
+      "t": 1798582054986,
+      "v": 190.05945015
     }
   ],
   "journal": [
@@ -4828,10 +4828,6 @@
   ],
   "priceHistory": {
     "AAPL": [
-      {
-        "t": 1789510144507,
-        "p": 331.34
-      },
       {
         "t": 1789512977361,
         "p": 331.34
@@ -8827,13 +8823,13 @@
       {
         "t": 1798559932050,
         "p": 343.54
+      },
+      {
+        "t": 1798582054986,
+        "p": 343.4
       }
     ],
     "MSFT": [
-      {
-        "t": 1789512977361,
-        "p": 497.12
-      },
       {
         "t": 1789513738954,
         "p": 497.12
@@ -12829,13 +12825,13 @@
       {
         "t": 1798559932050,
         "p": 461.09
+      },
+      {
+        "t": 1798582054986,
+        "p": 461.84
       }
     ],
     "GOOGL": [
-      {
-        "t": 1789512977361,
-        "p": 344.98
-      },
       {
         "t": 1789513738954,
         "p": 344.98
@@ -16831,13 +16827,13 @@
       {
         "t": 1798559932050,
         "p": 285.87
+      },
+      {
+        "t": 1798582054986,
+        "p": 285.55
       }
     ],
     "AMZN": [
-      {
-        "t": 1789512977361,
-        "p": 248.42
-      },
       {
         "t": 1789513738954,
         "p": 248.42
@@ -20833,13 +20829,13 @@
       {
         "t": 1798559932050,
         "p": 272.78
+      },
+      {
+        "t": 1798582054986,
+        "p": 273.99
       }
     ],
     "NVDA": [
-      {
-        "t": 1789512977361,
-        "p": 212.17
-      },
       {
         "t": 1789513738954,
         "p": 212.17
@@ -24835,13 +24831,13 @@
       {
         "t": 1798559932050,
         "p": 141.29
+      },
+      {
+        "t": 1798582054986,
+        "p": 140.11
       }
     ],
     "META": [
-      {
-        "t": 1789512977361,
-        "p": 670.24
-      },
       {
         "t": 1789513738954,
         "p": 670.24
@@ -28837,13 +28833,13 @@
       {
         "t": 1798559932050,
         "p": 725.49
+      },
+      {
+        "t": 1798582054986,
+        "p": 722.07
       }
     ],
     "TSLA": [
-      {
-        "t": 1789512977361,
-        "p": 356.58
-      },
       {
         "t": 1789513738954,
         "p": 356.58
@@ -32839,13 +32835,13 @@
       {
         "t": 1798559932050,
         "p": 386.55
+      },
+      {
+        "t": 1798582054986,
+        "p": 384.24
       }
     ],
     "SPY": [
-      {
-        "t": 1789512977361,
-        "p": 757.39
-      },
       {
         "t": 1789513738954,
         "p": 757.39
@@ -36841,13 +36837,13 @@
       {
         "t": 1798559932050,
         "p": 736.48
+      },
+      {
+        "t": 1798582054986,
+        "p": 736.27
       }
     ],
     "QQQ": [
-      {
-        "t": 1789512977361,
-        "p": 704.54
-      },
       {
         "t": 1789513738954,
         "p": 704.54
@@ -40843,13 +40839,13 @@
       {
         "t": 1798559932050,
         "p": 677.91
+      },
+      {
+        "t": 1798582054986,
+        "p": 674.72
       }
     ],
     "XLK": [
-      {
-        "t": 1789512977361,
-        "p": 183.74
-      },
       {
         "t": 1789513738954,
         "p": 183.74
@@ -44845,13 +44841,13 @@
       {
         "t": 1798559932050,
         "p": 166.98
+      },
+      {
+        "t": 1798582054986,
+        "p": 166.3
       }
     ],
     "XLF": [
-      {
-        "t": 1789512977361,
-        "p": 56.85
-      },
       {
         "t": 1789513738954,
         "p": 56.85
@@ -48847,13 +48843,13 @@
       {
         "t": 1798559932050,
         "p": 55.93
+      },
+      {
+        "t": 1798582054986,
+        "p": 55.97
       }
     ],
     "XLE": [
-      {
-        "t": 1789512977361,
-        "p": 65.93
-      },
       {
         "t": 1789513738954,
         "p": 65.93
@@ -52849,13 +52845,13 @@
       {
         "t": 1798559932050,
         "p": 62.63
+      },
+      {
+        "t": 1798582054986,
+        "p": 63.11
       }
     ],
     "XLV": [
-      {
-        "t": 1789512977361,
-        "p": 167.66
-      },
       {
         "t": 1789513738954,
         "p": 167.66
@@ -56851,13 +56847,13 @@
       {
         "t": 1798559932050,
         "p": 181.09
+      },
+      {
+        "t": 1798582054986,
+        "p": 181.71
       }
     ],
     "XLY": [
-      {
-        "t": 1789512977361,
-        "p": 110.88
-      },
       {
         "t": 1789513738954,
         "p": 110.88
@@ -60853,13 +60849,13 @@
       {
         "t": 1798559932050,
         "p": 118.31
+      },
+      {
+        "t": 1798582054986,
+        "p": 118.42
       }
     ],
     "XLP": [
-      {
-        "t": 1789512977361,
-        "p": 83.73
-      },
       {
         "t": 1789513738954,
         "p": 83.73
@@ -64855,13 +64851,13 @@
       {
         "t": 1798559932050,
         "p": 88.83
+      },
+      {
+        "t": 1798582054986,
+        "p": 89.24
       }
     ],
     "GLD": [
-      {
-        "t": 1789512977361,
-        "p": 394.15
-      },
       {
         "t": 1789513738954,
         "p": 394.15
@@ -68857,13 +68853,13 @@
       {
         "t": 1798559932050,
         "p": 326.44
+      },
+      {
+        "t": 1798582054986,
+        "p": 324.24
       }
     ],
     "TLT": [
-      {
-        "t": 1789512977361,
-        "p": 80.71
-      },
       {
         "t": 1789513738954,
         "p": 80.71
@@ -72859,13 +72855,13 @@
       {
         "t": 1798559932050,
         "p": 79.47
+      },
+      {
+        "t": 1798582054986,
+        "p": 79.45
       }
     ],
     "VNQ": [
-      {
-        "t": 1789512977361,
-        "p": 94.1
-      },
       {
         "t": 1789513738954,
         "p": 94.1
@@ -76861,12 +76857,16 @@
       {
         "t": 1798559932050,
         "p": 97.65
+      },
+      {
+        "t": 1798582054986,
+        "p": 97.44
       }
     ]
   },
   "fundamentals": {
     "AAPL": {
-      "updatedAt": 1798559932050,
+      "updatedAt": 1798582054986,
       "category": "Fast Grower",
       "pe": 38.0052,
       "epsGrowth": 0.20309999999999997,
@@ -76876,7 +76876,7 @@
       "fcfProxy": 36.9211,
       "marketCap": 5023339.5,
       "industry": "Technology",
-      "drawdown": 0.0418363362525799,
+      "drawdown": 0.04222680872427077,
       "unsustainableGrowth": false,
       "flags": {
         "categoryDowngrade": false,
@@ -76888,7 +76888,7 @@
       }
     },
     "MSFT": {
-      "updatedAt": 1798559932050,
+      "updatedAt": 1798582054986,
       "category": "Fast Grower",
       "pe": 24.2955,
       "epsGrowth": 0.3624,
@@ -76898,7 +76898,7 @@
       "fcfProxy": 57.7962,
       "marketCap": 3465285,
       "industry": "Technology",
-      "drawdown": 0.17040302267002516,
+      "drawdown": 0.1690536164087801,
       "unsustainableGrowth": false,
       "flags": {
         "categoryDowngrade": false,
@@ -76910,7 +76910,7 @@
       }
     },
     "GOOGL": {
-      "updatedAt": 1798559932050,
+      "updatedAt": 1798582054986,
       "category": "Fast Grower",
       "pe": 15.1047,
       "epsGrowth": 0.9192,
@@ -76920,7 +76920,7 @@
       "fcfProxy": 55.2561,
       "marketCap": 3560096.5,
       "industry": "Media",
-      "drawdown": 0.20721595163482065,
+      "drawdown": 0.20810338611719673,
       "unsustainableGrowth": true,
       "flags": {
         "categoryDowngrade": false,
@@ -76932,7 +76932,7 @@
       }
     },
     "AMZN": {
-      "updatedAt": 1798559932050,
+      "updatedAt": 1798582054986,
       "category": "Fast Grower",
       "pe": 21.9995,
       "epsGrowth": 0.7476,
@@ -76942,7 +76942,7 @@
       "fcfProxy": 188.87,
       "marketCap": 2965070.5,
       "industry": "Retail",
-      "drawdown": 0.00536007292616236,
+      "drawdown": 0.0009480401093892102,
       "unsustainableGrowth": true,
       "flags": {
         "categoryDowngrade": false,
@@ -76954,7 +76954,7 @@
       }
     },
     "NVDA": {
-      "updatedAt": 1798559932050,
+      "updatedAt": 1798582054986,
       "category": "Fast Grower",
       "pe": 15.0446,
       "epsGrowth": 1.3051,
@@ -76964,7 +76964,7 @@
       "fcfProxy": 22.8877,
       "marketCap": 3403920,
       "industry": "Semiconductors",
-      "drawdown": 0.41702426142927884,
+      "drawdown": 0.4218930516586895,
       "unsustainableGrowth": true,
       "flags": {
         "categoryDowngrade": false,
@@ -76976,7 +76976,7 @@
       }
     },
     "META": {
-      "updatedAt": 1798559932050,
+      "updatedAt": 1798582054986,
       "category": "Fast Grower",
       "pe": 25.0325,
       "epsGrowth": 0.2984,
@@ -76986,7 +76986,7 @@
       "fcfProxy": 45.97,
       "marketCap": 1883668.5,
       "industry": "Media",
-      "drawdown": 0.06700189045641022,
+      "drawdown": 0.07140009516583287,
       "unsustainableGrowth": false,
       "flags": {
         "categoryDowngrade": false,
@@ -76998,7 +76998,7 @@
       }
     },
     "TSLA": {
-      "updatedAt": 1798559932050,
+      "updatedAt": 1798582054986,
       "category": "Cyclical",
       "pe": 483.0712,
       "epsGrowth": -0.3917,
@@ -77008,7 +77008,7 @@
       "fcfProxy": 353.9225,
       "marketCap": 1555489.2,
       "industry": "Automobiles",
-      "drawdown": 0.08995668142009601,
+      "drawdown": 0.09539504661455876,
       "unsustainableGrowth": false,
       "flags": {
         "categoryDowngrade": false,
@@ -77020,7 +77020,7 @@
       }
     },
     "SPY": {
-      "updatedAt": 1798559932050,
+      "updatedAt": 1798582054986,
       "category": "ETF/Index",
       "pe": null,
       "epsGrowth": null,
@@ -77030,7 +77030,7 @@
       "fcfProxy": null,
       "marketCap": null,
       "industry": null,
-      "drawdown": 0.05687100615963832,
+      "drawdown": 0.05713993007978077,
       "unsustainableGrowth": false,
       "flags": {
         "categoryDowngrade": false,
@@ -77039,7 +77039,7 @@
       }
     },
     "QQQ": {
-      "updatedAt": 1798559932050,
+      "updatedAt": 1798582054986,
       "category": "ETF/Index",
       "pe": null,
       "epsGrowth": null,
@@ -77049,7 +77049,7 @@
       "fcfProxy": null,
       "marketCap": null,
       "industry": null,
-      "drawdown": 0.11112422311383842,
+      "drawdown": 0.11530695198384594,
       "unsustainableGrowth": false,
       "flags": {
         "categoryDowngrade": false,
@@ -77058,7 +77058,7 @@
       }
     },
     "XLK": {
-      "updatedAt": 1798559932050,
+      "updatedAt": 1798582054986,
       "category": "ETF/Index",
       "pe": null,
       "epsGrowth": null,
@@ -77068,7 +77068,7 @@
       "fcfProxy": null,
       "marketCap": null,
       "industry": null,
-      "drawdown": 0.17804577898104856,
+      "drawdown": 0.18139305931577648,
       "unsustainableGrowth": false,
       "flags": {
         "categoryDowngrade": false,
@@ -77077,7 +77077,7 @@
       }
     },
     "XLF": {
-      "updatedAt": 1798559932050,
+      "updatedAt": 1798582054986,
       "category": "ETF/Index",
       "pe": null,
       "epsGrowth": null,
@@ -77087,7 +77087,7 @@
       "fcfProxy": null,
       "marketCap": null,
       "industry": null,
-      "drawdown": 0.05523648648648654,
+      "drawdown": 0.05456081081081088,
       "unsustainableGrowth": false,
       "flags": {
         "categoryDowngrade": false,
@@ -77096,7 +77096,7 @@
       }
     },
     "XLE": {
-      "updatedAt": 1798559932050,
+      "updatedAt": 1798582054986,
       "category": "ETF/Index",
       "pe": null,
       "epsGrowth": null,
@@ -77106,7 +77106,7 @@
       "fcfProxy": null,
       "marketCap": null,
       "industry": null,
-      "drawdown": 0.10554127392173655,
+      "drawdown": 0.09868608968866034,
       "unsustainableGrowth": false,
       "flags": {
         "categoryDowngrade": false,
@@ -77115,7 +77115,7 @@
       }
     },
     "XLV": {
-      "updatedAt": 1798559932050,
+      "updatedAt": 1798582054986,
       "category": "ETF/Index",
       "pe": null,
       "epsGrowth": null,
@@ -77125,7 +77125,7 @@
       "fcfProxy": null,
       "marketCap": null,
       "industry": null,
-      "drawdown": 0.047045203388938577,
+      "drawdown": 0.04378256064831865,
       "unsustainableGrowth": false,
       "flags": {
         "categoryDowngrade": false,
@@ -77134,7 +77134,7 @@
       }
     },
     "XLY": {
-      "updatedAt": 1798559932050,
+      "updatedAt": 1798582054986,
       "category": "ETF/Index",
       "pe": null,
       "epsGrowth": null,
@@ -77144,7 +77144,7 @@
       "fcfProxy": null,
       "marketCap": null,
       "industry": null,
-      "drawdown": 0.03695563695563689,
+      "drawdown": 0.036060236060236,
       "unsustainableGrowth": false,
       "flags": {
         "categoryDowngrade": false,
@@ -77153,7 +77153,7 @@
       }
     },
     "XLP": {
-      "updatedAt": 1798559932050,
+      "updatedAt": 1798582054986,
       "category": "ETF/Index",
       "pe": null,
       "epsGrowth": null,
@@ -77163,7 +77163,7 @@
       "fcfProxy": null,
       "marketCap": null,
       "industry": null,
-      "drawdown": 0.04381054897739513,
+      "drawdown": 0.039397201291711634,
       "unsustainableGrowth": false,
       "flags": {
         "categoryDowngrade": false,
@@ -77172,7 +77172,7 @@
       }
     },
     "GLD": {
-      "updatedAt": 1798559932050,
+      "updatedAt": 1798582054986,
       "category": "ETF/Index",
       "pe": null,
       "epsGrowth": null,
@@ -77182,7 +77182,7 @@
       "fcfProxy": null,
       "marketCap": null,
       "industry": null,
-      "drawdown": 0.18931134676037453,
+      "drawdown": 0.19477487769140986,
       "unsustainableGrowth": false,
       "flags": {
         "categoryDowngrade": false,
@@ -77191,7 +77191,7 @@
       }
     },
     "TLT": {
-      "updatedAt": 1798559932050,
+      "updatedAt": 1798582054986,
       "category": "ETF/Index",
       "pe": null,
       "epsGrowth": null,
@@ -77201,7 +77201,7 @@
       "fcfProxy": null,
       "marketCap": null,
       "industry": null,
-      "drawdown": 0.03555825242718454,
+      "drawdown": 0.03580097087378644,
       "unsustainableGrowth": false,
       "flags": {
         "categoryDowngrade": false,
@@ -77210,7 +77210,7 @@
       }
     },
     "VNQ": {
-      "updatedAt": 1798559932050,
+      "updatedAt": 1798582054986,
       "category": "ETF/Index",
       "pe": null,
       "epsGrowth": null,
@@ -77220,7 +77220,7 @@
       "fcfProxy": null,
       "marketCap": null,
       "industry": null,
-      "drawdown": 0.0059045098238827065,
+      "drawdown": 0.008042349587702394,
       "unsustainableGrowth": false,
       "flags": {
         "categoryDowngrade": false,
@@ -77252,8 +77252,8 @@
   "dayStartDate": "Tue Dec 29 2026",
   "dayStartEquity": 190.71657473000002,
   "sentiment": {
-    "global": 0.5,
-    "updatedAt": 1798559938218,
+    "global": 0.75,
+    "updatedAt": 1798582062180,
     "headlineCount": 40,
     "mentions": {
       "AAPL": 0,
@@ -77276,7 +77276,7 @@
       "VNQ": 0
     }
   },
-  "lastPriceUpdate": 1798559932050,
+  "lastPriceUpdate": 1798582054986,
   "lastFetchError": null,
   "watchlist": [
     "AAPL",
@@ -77330,15 +77330,15 @@
   "signals": {
     "AAPL": {
       "ticker": "AAPL",
-      "current": 343.54,
-      "sma": 345.274,
-      "deviation": -0.0050220983914224075,
-      "momentum": -0.006161946365030218,
-      "volatility": 0.0014233046965659302,
-      "sentiment": 0.35,
-      "score": -0.007814327952263833,
+      "current": 343.4,
+      "sma": 345.1605,
+      "deviation": -0.005100525697465486,
+      "momentum": -0.006566956924234208,
+      "volatility": 0.001271609935439798,
+      "sentiment": 0.5249999999999999,
+      "score": 0.020309469604631203,
       "fundamentals": {
-        "updatedAt": 1798559932050,
+        "updatedAt": 1798582054986,
         "category": "Fast Grower",
         "pe": 38.0052,
         "epsGrowth": 0.20309999999999997,
@@ -77348,7 +77348,7 @@
         "fcfProxy": 36.9211,
         "marketCap": 5023339.5,
         "industry": "Technology",
-        "drawdown": 0.0418363362525799,
+        "drawdown": 0.04222680872427077,
         "unsustainableGrowth": false,
         "flags": {
           "categoryDowngrade": false,
@@ -77359,7 +77359,7 @@
           "prevDebtEquity": 0.7147
         },
         "peg": 1.8712555391432795,
-        "lynchScore": 50.67068552972649
+        "lynchScore": 50.53568200999183
       },
       "lynch": {
         "peg": 1.8712555391432795,
@@ -77367,22 +77367,22 @@
         "growthBonus": 10,
         "dePenalty": 5,
         "weakBalanceSheet": false,
-        "momentumAdj": -2.0539821216767393,
-        "lynchScore": 50.67068552972649,
+        "momentumAdj": -2.188985641411403,
+        "lynchScore": 50.53568200999183,
         "sharpDowntrend": false
       }
     },
     "MSFT": {
       "ticker": "MSFT",
-      "current": 461.09,
-      "sma": 465.93,
-      "deviation": -0.010387826497542618,
-      "momentum": -0.011872361399824316,
-      "volatility": 0.002097345648698829,
-      "sentiment": 0.35,
-      "score": -0.07494517351398085,
+      "current": 461.84,
+      "sma": 465.69050000000004,
+      "deviation": -0.008268367080711476,
+      "momentum": -0.010265092257248828,
+      "volatility": 0.001781127011474112,
+      "sentiment": 0.5249999999999999,
+      "score": -0.025314788484581574,
       "fundamentals": {
-        "updatedAt": 1798559932050,
+        "updatedAt": 1798582054986,
         "category": "Fast Grower",
         "pe": 24.2955,
         "epsGrowth": 0.3624,
@@ -77392,7 +77392,7 @@
         "fcfProxy": 57.7962,
         "marketCap": 3465285,
         "industry": "Technology",
-        "drawdown": 0.17040302267002516,
+        "drawdown": 0.1690536164087801,
         "unsustainableGrowth": false,
         "flags": {
           "categoryDowngrade": false,
@@ -77403,7 +77403,7 @@
           "prevDebtEquity": 0.2263
         },
         "peg": 0.6704056291390729,
-        "lynchScore": 89.33848990866784
+        "lynchScore": 89.87424628952633
       },
       "lynch": {
         "peg": 0.6704056291390729,
@@ -77411,22 +77411,22 @@
         "growthBonus": 0,
         "dePenalty": 0,
         "weakBalanceSheet": false,
-        "momentumAdj": -3.957453799941439,
-        "lynchScore": 89.33848990866784,
+        "momentumAdj": -3.421697419082943,
+        "lynchScore": 89.87424628952633,
         "sharpDowntrend": false
       }
     },
     "GOOGL": {
       "ticker": "GOOGL",
-      "current": 285.87,
-      "sma": 292.05499999999995,
-      "deviation": -0.02117751793326581,
-      "momentum": -0.02403468642245065,
-      "volatility": 0.004966601287840973,
-      "sentiment": 0.35,
-      "score": -0.22239329221206794,
+      "current": 285.55,
+      "sma": 291.687,
+      "deviation": -0.021039676091152502,
+      "momentum": -0.025127172168925654,
+      "volatility": 0.004878307821808821,
+      "sentiment": 0.5249999999999999,
+      "score": -0.2083870904589029,
       "fundamentals": {
-        "updatedAt": 1798559932050,
+        "updatedAt": 1798582054986,
         "category": "Fast Grower",
         "pe": 15.1047,
         "epsGrowth": 0.9192,
@@ -77436,7 +77436,7 @@
         "fcfProxy": 55.2561,
         "marketCap": 3560096.5,
         "industry": "Media",
-        "drawdown": 0.20721595163482065,
+        "drawdown": 0.20810338611719673,
         "unsustainableGrowth": true,
         "flags": {
           "categoryDowngrade": false,
@@ -77447,7 +77447,7 @@
           "prevDebtEquity": 0.1846
         },
         "peg": 0.16432441253263708,
-        "lynchScore": 90.34519373385675
+        "lynchScore": 89.98103181836507
       },
       "lynch": {
         "peg": 0.16432441253263708,
@@ -77455,22 +77455,22 @@
         "growthBonus": 0,
         "dePenalty": 0,
         "weakBalanceSheet": false,
-        "momentumAdj": -8.011562140816883,
-        "lynchScore": 90.34519373385675,
+        "momentumAdj": -8.375724056308552,
+        "lynchScore": 89.98103181836507,
         "sharpDowntrend": false
       }
     },
     "AMZN": {
       "ticker": "AMZN",
-      "current": 272.78,
-      "sma": 274.0635,
-      "deviation": -0.004683221224278329,
-      "momentum": -0.005214981218773958,
-      "volatility": 0.001729371077073103,
-      "sentiment": 0.35,
-      "score": 0.007174559559092394,
+      "current": 273.99,
+      "sma": 274.05249999999995,
+      "deviation": -0.00022805849244193419,
+      "momentum": -0.0008023048028881895,
+      "volatility": 0.0019263298683470252,
+      "sentiment": 0.5249999999999999,
+      "score": 0.09188748806081004,
       "fundamentals": {
-        "updatedAt": 1798559932050,
+        "updatedAt": 1798582054986,
         "category": "Fast Grower",
         "pe": 21.9995,
         "epsGrowth": 0.7476,
@@ -77480,7 +77480,7 @@
         "fcfProxy": 188.87,
         "marketCap": 2965070.5,
         "industry": "Retail",
-        "drawdown": 0.00536007292616236,
+        "drawdown": 0.0009480401093892102,
         "unsustainableGrowth": true,
         "flags": {
           "categoryDowngrade": false,
@@ -77491,7 +77491,7 @@
           "prevDebtEquity": 0.2821
         },
         "peg": 0.2942683253076511,
-        "lynchScore": 95.31898967399884
+        "lynchScore": 96.78988181262743
       },
       "lynch": {
         "peg": 0.2942683253076511,
@@ -77499,22 +77499,22 @@
         "growthBonus": 0,
         "dePenalty": 0,
         "weakBalanceSheet": false,
-        "momentumAdj": -1.7383270729246527,
-        "lynchScore": 95.31898967399884,
+        "momentumAdj": -0.2674349342960632,
+        "lynchScore": 96.78988181262743,
         "sharpDowntrend": false
       }
     },
     "NVDA": {
       "ticker": "NVDA",
-      "current": 141.29,
-      "sma": 141.71549999999996,
-      "deviation": -0.0030024944342712774,
-      "momentum": -0.0038073750264402484,
-      "volatility": 0.004221287292863168,
-      "sentiment": 0.35,
-      "score": 0.02121558555516103,
+      "current": 140.11,
+      "sma": 141.62949999999998,
+      "deviation": -0.010728697058169135,
+      "momentum": -0.012127194528661064,
+      "volatility": 0.0045585834769319355,
+      "sentiment": 0.5249999999999999,
+      "score": -0.04223102028493561,
       "fundamentals": {
-        "updatedAt": 1798559932050,
+        "updatedAt": 1798582054986,
         "category": "Fast Grower",
         "pe": 15.0446,
         "epsGrowth": 1.3051,
@@ -77524,7 +77524,7 @@
         "fcfProxy": 22.8877,
         "marketCap": 3403920,
         "industry": "Semiconductors",
-        "drawdown": 0.41702426142927884,
+        "drawdown": 0.4218930516586895,
         "unsustainableGrowth": true,
         "flags": {
           "categoryDowngrade": false,
@@ -77535,7 +77535,7 @@
           "prevDebtEquity": 0.1214
         },
         "peg": 0.1152754578193242,
-        "lynchScore": 97.57812041299334
+        "lynchScore": 94.8048472455864
       },
       "lynch": {
         "peg": 0.1152754578193242,
@@ -77543,22 +77543,22 @@
         "growthBonus": 0,
         "dePenalty": 0,
         "weakBalanceSheet": false,
-        "momentumAdj": -1.2691250088134163,
-        "lynchScore": 97.57812041299334,
+        "momentumAdj": -4.042398176220355,
+        "lynchScore": 94.8048472455864,
         "sharpDowntrend": false
       }
     },
     "META": {
       "ticker": "META",
-      "current": 725.49,
-      "sma": 734.9075,
-      "deviation": -0.012814537884019442,
-      "momentum": -0.015470422993933934,
-      "volatility": 0.0042361435574599,
-      "sentiment": 0.35,
-      "score": -0.12392265636731938,
+      "current": 722.07,
+      "sma": 734.1665,
+      "deviation": -0.016476507713168595,
+      "momentum": -0.02011154989211407,
+      "volatility": 0.004311618110922161,
+      "sentiment": 0.5249999999999999,
+      "score": -0.1483761940299112,
       "fundamentals": {
-        "updatedAt": 1798559932050,
+        "updatedAt": 1798582054986,
         "category": "Fast Grower",
         "pe": 25.0325,
         "epsGrowth": 0.2984,
@@ -77568,7 +77568,7 @@
         "fcfProxy": 45.97,
         "marketCap": 1883668.5,
         "industry": "Media",
-        "drawdown": 0.06700189045641022,
+        "drawdown": 0.07140009516583287,
         "unsustainableGrowth": false,
         "flags": {
           "categoryDowngrade": false,
@@ -77579,7 +77579,7 @@
           "prevDebtEquity": 0.2971
         },
         "peg": 0.8388907506702412,
-        "lynchScore": 91.45428482865294
+        "lynchScore": 89.90724252925956
       },
       "lynch": {
         "peg": 0.8388907506702412,
@@ -77587,22 +77587,22 @@
         "growthBonus": 5,
         "dePenalty": 0,
         "weakBalanceSheet": false,
-        "momentumAdj": -5.156807664644645,
-        "lynchScore": 91.45428482865294,
+        "momentumAdj": -6.703849964038024,
+        "lynchScore": 89.90724252925956,
         "sharpDowntrend": false
       }
     },
     "TSLA": {
       "ticker": "TSLA",
-      "current": 386.55,
-      "sma": 391.8400000000001,
-      "deviation": -0.013500408329930777,
-      "momentum": -0.017711933319780368,
-      "volatility": 0.006710434904091847,
-      "sentiment": 0.35,
-      "score": -0.16021591921979134,
+      "current": 384.24,
+      "sma": 391.3760000000001,
+      "deviation": -0.018233105760189893,
+      "momentum": -0.02358202886765596,
+      "volatility": 0.006795919923028975,
+      "sentiment": 0.5249999999999999,
+      "score": -0.19970545558569675,
       "fundamentals": {
-        "updatedAt": 1798559932050,
+        "updatedAt": 1798582054986,
         "category": "Cyclical",
         "pe": 483.0712,
         "epsGrowth": -0.3917,
@@ -77612,7 +77612,7 @@
         "fcfProxy": 353.9225,
         "marketCap": 1555489.2,
         "industry": "Automobiles",
-        "drawdown": 0.08995668142009601,
+        "drawdown": 0.09539504661455876,
         "unsustainableGrowth": false,
         "flags": {
           "categoryDowngrade": false,
@@ -77631,22 +77631,22 @@
         "growthBonus": 0,
         "dePenalty": 0,
         "weakBalanceSheet": false,
-        "momentumAdj": -5.903977773260123,
+        "momentumAdj": -7.860676289218653,
         "lynchScore": 0,
         "sharpDowntrend": false
       }
     },
     "SPY": {
       "ticker": "SPY",
-      "current": 736.48,
-      "sma": 739.6809999999998,
-      "deviation": -0.004327541196812944,
-      "momentum": -0.005065993002174999,
-      "volatility": 0.0015487017750867144,
-      "sentiment": 0.35,
-      "score": 0.007416250004482261,
+      "current": 736.27,
+      "sma": 739.4829999999998,
+      "deviation": -0.004344927469596803,
+      "momentum": -0.005349688610296849,
+      "volatility": 0.001507289906347766,
+      "sentiment": 0.5249999999999999,
+      "score": 0.0373368677650687,
       "fundamentals": {
-        "updatedAt": 1798559932050,
+        "updatedAt": 1798582054986,
         "category": "ETF/Index",
         "pe": null,
         "epsGrowth": null,
@@ -77656,7 +77656,7 @@
         "fcfProxy": null,
         "marketCap": null,
         "industry": null,
-        "drawdown": 0.05687100615963832,
+        "drawdown": 0.05713993007978077,
         "unsustainableGrowth": false,
         "flags": {
           "categoryDowngrade": false,
@@ -77667,15 +77667,15 @@
     },
     "QQQ": {
       "ticker": "QQQ",
-      "current": 677.91,
-      "sma": 680.1630000000001,
-      "deviation": -0.003312441282457523,
-      "momentum": -0.004303507431995863,
-      "volatility": 0.0025014294642203335,
-      "sentiment": 0.35,
-      "score": 0.014289452723945148,
+      "current": 674.72,
+      "sma": 679.8570000000001,
+      "deviation": -0.007556000747216042,
+      "momentum": -0.008988896069561136,
+      "volatility": 0.0026735649936305665,
+      "sentiment": 0.5249999999999999,
+      "score": -0.006904422711441899,
       "fundamentals": {
-        "updatedAt": 1798559932050,
+        "updatedAt": 1798582054986,
         "category": "ETF/Index",
         "pe": null,
         "epsGrowth": null,
@@ -77685,7 +77685,7 @@
         "fcfProxy": null,
         "marketCap": null,
         "industry": null,
-        "drawdown": 0.11112422311383842,
+        "drawdown": 0.11530695198384594,
         "unsustainableGrowth": false,
         "flags": {
           "categoryDowngrade": false,
@@ -77696,15 +77696,15 @@
     },
     "XLK": {
       "ticker": "XLK",
-      "current": 166.98,
-      "sma": 167.4235,
-      "deviation": -0.0026489710225864366,
-      "momentum": -0.003461446645977635,
-      "volatility": 0.0031420271156862812,
-      "sentiment": 0.35,
-      "score": 0.025082941981848392,
+      "current": 166.3,
+      "sma": 167.3605,
+      "deviation": -0.006336620648241314,
+      "momentum": -0.007519694437813266,
+      "volatility": 0.00324320788473724,
+      "sentiment": 0.5249999999999999,
+      "score": 0.011495279844445955,
       "fundamentals": {
-        "updatedAt": 1798559932050,
+        "updatedAt": 1798582054986,
         "category": "ETF/Index",
         "pe": null,
         "epsGrowth": null,
@@ -77714,7 +77714,7 @@
         "fcfProxy": null,
         "marketCap": null,
         "industry": null,
-        "drawdown": 0.17804577898104856,
+        "drawdown": 0.18139305931577648,
         "unsustainableGrowth": false,
         "flags": {
           "categoryDowngrade": false,
@@ -77725,15 +77725,15 @@
     },
     "XLF": {
       "ticker": "XLF",
-      "current": 55.93,
-      "sma": 56.076500000000024,
-      "deviation": -0.002612502563462849,
-      "momentum": -0.0030303030303030607,
-      "volatility": 0.0008011094175383145,
-      "sentiment": 0.35,
-      "score": 0.03273196238868382,
+      "current": 55.97,
+      "sma": 56.070000000000014,
+      "deviation": -0.0017834849295526236,
+      "momentum": -0.002317290552584716,
+      "volatility": 0.00043816252597159795,
+      "sentiment": 0.5249999999999999,
+      "score": 0.07500073437614854,
       "fundamentals": {
-        "updatedAt": 1798559932050,
+        "updatedAt": 1798582054986,
         "category": "ETF/Index",
         "pe": null,
         "epsGrowth": null,
@@ -77743,7 +77743,7 @@
         "fcfProxy": null,
         "marketCap": null,
         "industry": null,
-        "drawdown": 0.05523648648648654,
+        "drawdown": 0.05456081081081088,
         "unsustainableGrowth": false,
         "flags": {
           "categoryDowngrade": false,
@@ -77754,15 +77754,15 @@
     },
     "XLE": {
       "ticker": "XLE",
-      "current": 62.63,
-      "sma": 62.14650000000002,
-      "deviation": 0.007780003700932233,
-      "momentum": 0.008859536082474296,
-      "volatility": 0.0016325109875675676,
-      "sentiment": 0.35,
-      "score": 0.17796480227216982,
+      "current": 63.11,
+      "sma": 62.198,
+      "deviation": 0.014662850895527171,
+      "momentum": 0.016591494845360842,
+      "volatility": 0.0022639262386260476,
+      "sentiment": 0.5249999999999999,
+      "score": 0.3065374492295919,
       "fundamentals": {
-        "updatedAt": 1798559932050,
+        "updatedAt": 1798582054986,
         "category": "ETF/Index",
         "pe": null,
         "epsGrowth": null,
@@ -77772,7 +77772,7 @@
         "fcfProxy": null,
         "marketCap": null,
         "industry": null,
-        "drawdown": 0.10554127392173655,
+        "drawdown": 0.09868608968866034,
         "unsustainableGrowth": false,
         "flags": {
           "categoryDowngrade": false,
@@ -77783,15 +77783,15 @@
     },
     "XLV": {
       "ticker": "XLV",
-      "current": 181.09,
-      "sma": 181.458,
-      "deviation": -0.002028017502672767,
-      "momentum": -0.002148997134670412,
-      "volatility": 0.0008583901479615258,
-      "sentiment": 0.35,
-      "score": 0.04479784171641847,
+      "current": 181.71,
+      "sma": 181.46949999999998,
+      "deviation": 0.0013252915779237047,
+      "momentum": 0.001267357284549362,
+      "volatility": 0.0009910872312068806,
+      "sentiment": 0.5249999999999999,
+      "score": 0.11895784250460568,
       "fundamentals": {
-        "updatedAt": 1798559932050,
+        "updatedAt": 1798582054986,
         "category": "ETF/Index",
         "pe": null,
         "epsGrowth": null,
@@ -77801,7 +77801,7 @@
         "fcfProxy": null,
         "marketCap": null,
         "industry": null,
-        "drawdown": 0.047045203388938577,
+        "drawdown": 0.04378256064831865,
         "unsustainableGrowth": false,
         "flags": {
           "categoryDowngrade": false,
@@ -77812,15 +77812,15 @@
     },
     "XLY": {
       "ticker": "XLY",
-      "current": 118.31,
-      "sma": 118.89250000000001,
-      "deviation": -0.004899383897218161,
-      "momentum": -0.005881858667338903,
-      "volatility": 0.001344483868268246,
-      "sentiment": 0.35,
-      "score": -0.00353838828735277,
+      "current": 118.42,
+      "sma": 118.86300000000001,
+      "deviation": -0.0037269798002743664,
+      "momentum": -0.004957566591042798,
+      "volatility": 0.0013706890375383694,
+      "sentiment": 0.5249999999999999,
+      "score": 0.0402001377661359,
       "fundamentals": {
-        "updatedAt": 1798559932050,
+        "updatedAt": 1798582054986,
         "category": "ETF/Index",
         "pe": null,
         "epsGrowth": null,
@@ -77830,7 +77830,7 @@
         "fcfProxy": null,
         "marketCap": null,
         "industry": null,
-        "drawdown": 0.03695563695563689,
+        "drawdown": 0.036060236060236,
         "unsustainableGrowth": false,
         "flags": {
           "categoryDowngrade": false,
@@ -77841,15 +77841,15 @@
     },
     "XLP": {
       "ticker": "XLP",
-      "current": 88.83,
-      "sma": 89.0555,
-      "deviation": -0.002532128841003607,
-      "momentum": -0.002022244691607761,
-      "volatility": 0.0020385406709572487,
-      "sentiment": 0.35,
-      "score": 0.05065041587421629,
+      "current": 89.24,
+      "sma": 89.06699999999998,
+      "deviation": 0.0019423580001573654,
+      "momentum": 0.0025839793281652594,
+      "volatility": 0.0021779491231780196,
+      "sentiment": 0.5249999999999999,
+      "score": 0.13877644834859484,
       "fundamentals": {
-        "updatedAt": 1798559932050,
+        "updatedAt": 1798582054986,
         "category": "ETF/Index",
         "pe": null,
         "epsGrowth": null,
@@ -77859,7 +77859,7 @@
         "fcfProxy": null,
         "marketCap": null,
         "industry": null,
-        "drawdown": 0.04381054897739513,
+        "drawdown": 0.039397201291711634,
         "unsustainableGrowth": false,
         "flags": {
           "categoryDowngrade": false,
@@ -77870,15 +77870,15 @@
     },
     "GLD": {
       "ticker": "GLD",
-      "current": 326.44,
-      "sma": 331.6404999999999,
-      "deviation": -0.015681136652489432,
-      "momentum": -0.018048369630610035,
-      "volatility": 0.0026273770202377626,
-      "sentiment": 0.35,
-      "score": -0.15111881999375798,
+      "current": 324.24,
+      "sma": 331.2305,
+      "deviation": -0.021104638612688135,
+      "momentum": -0.02466610516183368,
+      "volatility": 0.0029031355824865085,
+      "sentiment": 0.5249999999999999,
+      "score": -0.1994794576781339,
       "fundamentals": {
-        "updatedAt": 1798559932050,
+        "updatedAt": 1798582054986,
         "category": "ETF/Index",
         "pe": null,
         "epsGrowth": null,
@@ -77888,7 +77888,7 @@
         "fcfProxy": null,
         "marketCap": null,
         "industry": null,
-        "drawdown": 0.18931134676037453,
+        "drawdown": 0.19477487769140986,
         "unsustainableGrowth": false,
         "flags": {
           "categoryDowngrade": false,
@@ -77899,15 +77899,15 @@
     },
     "TLT": {
       "ticker": "TLT",
-      "current": 79.47,
-      "sma": 79.667,
-      "deviation": -0.0024727930008661392,
-      "momentum": -0.0025103552152629955,
-      "volatility": 0.0007606084709236198,
-      "sentiment": 0.35,
-      "score": 0.04128637205957471,
+      "current": 79.45,
+      "sma": 79.656,
+      "deviation": -0.0025861203173647065,
+      "momentum": -0.0027613907367892414,
+      "volatility": 0.0007294164558986506,
+      "sentiment": 0.5249999999999999,
+      "score": 0.07247734538041684,
       "fundamentals": {
-        "updatedAt": 1798559932050,
+        "updatedAt": 1798582054986,
         "category": "ETF/Index",
         "pe": null,
         "epsGrowth": null,
@@ -77917,7 +77917,7 @@
         "fcfProxy": null,
         "marketCap": null,
         "industry": null,
-        "drawdown": 0.03555825242718454,
+        "drawdown": 0.03580097087378644,
         "unsustainableGrowth": false,
         "flags": {
           "categoryDowngrade": false,
@@ -77928,15 +77928,15 @@
     },
     "VNQ": {
       "ticker": "VNQ",
-      "current": 97.65,
-      "sma": 98.03299999999999,
-      "deviation": -0.003906847694143619,
-      "momentum": -0.003977968176254595,
-      "volatility": 0.0015116443621887774,
-      "sentiment": 0.35,
-      "score": 0.024418517294337735,
+      "current": 97.44,
+      "sma": 98.00299999999999,
+      "deviation": -0.005744722100343747,
+      "momentum": -0.006119951040391763,
+      "volatility": 0.0011862054054168497,
+      "sentiment": 0.5249999999999999,
+      "score": 0.03301395229522386,
       "fundamentals": {
-        "updatedAt": 1798559932050,
+        "updatedAt": 1798582054986,
         "category": "ETF/Index",
         "pe": null,
         "epsGrowth": null,
@@ -77946,7 +77946,7 @@
         "fcfProxy": null,
         "marketCap": null,
         "industry": null,
-        "drawdown": 0.0059045098238827065,
+        "drawdown": 0.008042349587702394,
         "unsustainableGrowth": false,
         "flags": {
           "categoryDowngrade": false,
